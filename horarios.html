@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huerto Vecinal - Horarios</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo-container">
+      <div class="logo-icon">🌱</div>
+      <h1>Huerto Vecinal</h1>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="horarios.html" class="activo">Horarios</a></li>
+        <li><a href="organizacion.html">Organización</a></li>
+        <li><a href="visitas.html">Visitas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Gestión de Horarios y Turnos</h2>
+    <div class="layout-horarios-protagonista">
+      
+      <!-- Izquierda: Calendario destacado con botón compacto de voz arriba a la derecha -->
+      <section class="panel-calendario-destacado">
+        <div class="calendario-top-bar">
+          <div>
+            <h3>Calendario de Actividades</h3>
+            <span id="estado-voz" class="estado-voz-mini">Selecciona un día o usa el botón de voz</span>
+          </div>
+          <button id="btn-voz" class="btn-voz-mini" title="Activar comando por voz (ej. 'Día 15' o 'Leer horarios')">
+            🎙️ Voz
+          </button>
+        </div>
+
+        <div class="calendario-header">
+          <span>Diciembre 2026</span>
+          <span>Turnos Activos</span>
+        </div>
+        <div class="calendario-grid" id="calendario-grid">
+          <!-- Generado por JS -->
+        </div>
+      </section>
+
+      <!-- Derecha: 2 líneas de rectángulos con bordes ovalados (más sutil) -->
+      <section class="panel-horarios-secundario">
+        <h3>Horarios Disponibles</h3>
+        <p style="margin-bottom: 0.9rem; font-size: 0.85rem; color: #4a5d4e;">Turnos y disponibilidad por fecha:</p>
+        <div id="detalle-horarios" class="grid-rectangulos-horarios">
+          <!-- Generado por JS en 2 filas de rectángulos ovalados -->
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    Huerto Vecinal &copy; 2026 - Iniciativa Comunitaria Sostenible
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

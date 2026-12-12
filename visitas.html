@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huerto Vecinal - Visitas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo-container">
+      <div class="logo-icon">🌱</div>
+      <h1>Huerto Vecinal</h1>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="horarios.html">Horarios</a></li>
+        <li><a href="organizacion.html">Organización</a></li>
+        <li><a href="visitas.html" class="activo">Visitas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Guía de Visitas y Estado Botánico</h2>
+    <div class="layout-visitas">
+
+      <!-- Izquierda: Detalles y condiciones de plantas -->
+      <section class="panel-caja">
+        <h3>Detalles y condiciones de plantas:</h3>
+        <p style="margin-bottom: 1rem; font-size: 0.9rem;">Haz clic en el icono <strong>!</strong> de cada especie para ver su alerta de cuidado prioritario.</p>
+        <div class="grid-plantas" id="grid-plantas-visitas">
+          <!-- Renderizado dinámicamente desde script.js con las mismas plantas de organizacion.html -->
+        </div>
+      </section>
+
+      <!-- Derecha: Recomendaciones de IA -->
+      <aside class="ia-panel">
+        <h3>🤖 Recomendaciones de IA</h3>
+        <p style="font-size: 0.85rem; margin-bottom: 1rem; opacity: 0.9;">
+          Análisis automatizado según clima local y humedad del suelo:
+        </p>
+        <div id="contenedor-ia">
+          <div class="ia-sugerencia">
+            <strong>Riego óptimo:</strong> Se recomienda regar el <em>Tomate Cherry</em> antes de las 8:30 AM para evitar evaporación rápida.
+          </div>
+          <div class="ia-sugerencia">
+            <strong>Asociación benéfica:</strong> Mantener la <em>Albahaca Genovesa</em> cerca de las solanáceas repele pulgones de forma natural.
+          </div>
+          <div class="ia-sugerencia">
+            <strong>Ornamentales:</strong> La <em>Lavanda</em> y la <em>Caléndula</em> presentan niveles óptimos de floración; atraerán polinizadores esta semana.
+          </div>
+        </div>
+        <button id="btn-nueva-ia" class="btn-rojo" style="width: 100%; margin-top: 0.5rem;">Generar nueva recomendación</button>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer>
+    Huerto Vecinal &copy; 2026 - Iniciativa Comunitaria Sostenible
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

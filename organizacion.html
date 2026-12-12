@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huerto Vecinal - Organización</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo-container">
+      <div class="logo-icon">🌱</div>
+      <h1>Huerto Vecinal</h1>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="horarios.html">Horarios</a></li>
+        <li><a href="organizacion.html" class="activo">Organización</a></li>
+        <li><a href="visitas.html">Visitas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Organización del Huerto</h2>
+    <div class="layout-tres-columnas">
+
+      <!-- Apartado Izquierdo: Asignación de herramientas -->
+      <section class="panel-caja">
+        <h3>Asignación de herramientas</h3>
+        <p style="font-weight: bold; color: var(--color-verde-principal); margin: 0.75rem 0;">Cuidadores:</p>
+        <div id="lista-cuidadores">
+          <div class="lista-item">
+            <span class="codigo-badge">CUI-01</span>
+            <strong>Elena Morales</strong><br>
+            <small>Kit de poda y regadera manual</small>
+          </div>
+          <div class="lista-item">
+            <span class="codigo-badge">CUI-02</span>
+            <strong>Carlos Mendoza</strong><br>
+            <small>Pala de trasplante y rastrillo</small>
+          </div>
+          <div class="lista-item">
+            <span class="codigo-badge">CUI-03</span>
+            <strong>Sofía Paredes</strong><br>
+            <small>Pulverizador orgánico y guantes</small>
+          </div>
+          <div class="lista-item">
+            <span class="codigo-badge">CUI-04</span>
+            <strong>Javier Quispe</strong><br>
+            <small>Carretilla y medidor de humedad</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- Apartado Central: Modificar entradas (Plantas compartidas con visitas.html) -->
+      <section class="panel-caja">
+        <h3>Modificar entradas</h3>
+        <p style="font-weight: bold; color: var(--color-verde-principal); margin: 0.75rem 0;">Plantas:</p>
+        <div id="lista-plantas-org">
+          <!-- Renderizado dinámicamente desde script.js -->
+        </div>
+
+        <form id="form-modificar-planta" class="form-editar">
+          <strong>Actualizar detalle de planta:</strong>
+          <select id="select-planta-editar"></select>
+          <input type="text" id="input-nuevo-estado" placeholder="Nuevo estado o detalle de cultivo..." required>
+          <button type="submit" class="btn-rojo">Guardar Cambios</button>
+        </form>
+      </section>
+
+      <!-- Apartado Derecho: Panel de orientación -->
+      <section class="panel-caja">
+        <h3>Panel de orientación</h3>
+        <p style="font-weight: bold; color: var(--color-verde-principal); margin: 0.75rem 0;">Sesiones de orientación</p>
+        <div class="lista-item">
+          <strong>Introducción al Compostaje</strong><br>
+          <small>📅 14 Dic 2026 | ⏰ 10:00 AM</small>
+        </div>
+        <div class="lista-item">
+          <strong>Control Natural de Plagas</strong><br>
+          <small>📅 18 Dic 2026 | ⏰ 04:30 PM</small>
+        </div>
+        <div class="lista-item">
+          <strong>Siembra de Hortalizas de Estación</strong><br>
+          <small>📅 22 Dic 2026 | ⏰ 09:30 AM</small>
+        </div>
+        <div class="lista-item">
+          <strong>Cuidado de Plantas Ornamentales</strong><br>
+          <small>📅 27 Dic 2026 | ⏰ 11:00 AM</small>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    Huerto Vecinal &copy; 2026 - Iniciativa Comunitaria Sostenible
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
